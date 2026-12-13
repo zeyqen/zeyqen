@@ -1,28 +1,28 @@
-&lt;div align="center"&gt;
+<div align="center">
 
-  &lt;p align="center"&gt;
-    &lt;img src="./website/assets/branding/zeyqen-wordmark-bordered.svg" alt="ZEYQEN wordmark" width="400" /&gt;
-  &lt;/p&gt;
+  <p align="center">
+    <img src="./website/assets/branding/zeyqen-wordmark-bordered.svg" alt="ZEYQEN wordmark" width="400" />
+  </p>
 
-  &lt;br /&gt;
+  <br />
 
-  &lt;a href="https://github.com/DenverCoder1/readme-typing-svg"&gt;
-    &lt;img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1100&amp;color=93032E&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=42&amp;lines=Downloads%2C+minus+the+noise.;Built+for+Windows.;Less+clutter.+More+control."
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1100&color=93032E&center=true&vCenter=true&width=620&height=42&lines=Downloads%2C+minus+the+noise.;Built+for+Windows.;Less+clutter.+More+control."
       alt="Downloads, minus the noise. Built for Windows. Less clutter. More control."
-    /&gt;
-  &lt;/a&gt;
+    />
+  </a>
 
-  &lt;p&gt;&lt;strong&gt;A Windows-first download manager.&lt;/strong&gt;&lt;/p&gt;
+  <p><strong>A Windows-first download manager.</strong></p>
 
-  &lt;p&gt;
-    &lt;img alt="Project status: architecture and development" src="https://img.shields.io/badge/status-architecture%20%26%20development-93032E?style=flat-square&amp;labelColor=151515" /&gt;
-    &lt;img alt="Platform: Windows" src="https://img.shields.io/badge/platform-Windows-93032E?style=flat-square&amp;labelColor=151515" /&gt;
-    &lt;img alt="Core language: C++23 candidate" src="https://img.shields.io/badge/core-C%2B%2B23%20candidate-93032E?style=flat-square&amp;labelColor=151515" /&gt;
-    &lt;img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-93032E?style=flat-square&amp;labelColor=151515" /&gt;
-  &lt;/p&gt;
+  <p>
+    <img alt="Project status: architecture and development" src="https://img.shields.io/badge/status-architecture%20%26%20development-93032E?style=flat-square&labelColor=151515" />
+    <img alt="Platform: Windows" src="https://img.shields.io/badge/platform-Windows-93032E?style=flat-square&labelColor=151515" />
+    <img alt="Core language: C++23 candidate" src="https://img.shields.io/badge/core-C%2B%2B23%20candidate-93032E?style=flat-square&labelColor=151515" />
+    <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-93032E?style=flat-square&labelColor=151515" />
+  </p>
 
-&lt;/div&gt;
+</div>
 
 ---
 
@@ -35,12 +35,12 @@
 
 ---
 
-&lt;div align="center"&gt;
+<div align="center">
 
-  &lt;h3&gt;LESS NOISE. MORE CONTROL.&lt;/h3&gt;
+  <h3>LESS NOISE. MORE CONTROL.</h3>
 
-  &lt;sub&gt;808s &amp; daydreams.&lt;/sub&gt;
-  &lt;br /&gt;
-  &lt;sub&gt;Built by &lt;a href="https://github.com/kaxokaze"&gt;kaxokaze&lt;/a&gt;.&lt;/sub&gt;
+  <sub>808s &amp; daydreams.</sub>
+  <br />
+  <sub>Built by <a href="https://github.com/kaxokaze">kaxokaze</a>.</sub>
 
-&lt;/div&gt;
+</div>
