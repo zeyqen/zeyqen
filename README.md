@@ -3,9 +3,6 @@
   <p align="center">
     <img src="./website/assets/branding/zeyqen-wordmark-bordered.svg" alt="ZEYQEN wordmark" width="400" />
   </p>
-
-  <br />
-
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img
       src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1100&color=93032E&center=true&vCenter=true&width=620&height=42&lines=Downloads%2C+minus+the+noise.;Built+for+Windows.;Less+clutter.+More+control."
